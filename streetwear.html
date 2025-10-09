@@ -61,10 +61,30 @@
                 animation: pulse 1s infinite;
                 transform: rotate(345deg) scale(1.1);
             }
-    </style>
+            .menu
+            {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+
+            }
+            .menu a
+            {
+                color: white;
+                text-decoration: none;
+                font-size: 0.95em;
+                padding: 6px 10px;
+                transition: background-color 0.3s ease;
+            }
+            .menu a:hover
+            {
+                background: #004D26;
+                border-radius: 4px;
+            }
+            </style>
 </head>
 <body>
-    <header>
+    <header class="menu">
             <a href="#">Rólunk</a>
             <a href="#">Blog</a>
             <a href="#">Áruház</a>
